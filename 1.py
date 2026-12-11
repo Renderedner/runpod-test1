@@ -170,7 +170,7 @@ cd       ~/rptest/
 git init
 git add *
 git status
-git commit -m "qwen-medium"
+git commit -m "qwen-medium2"
 git status
 git remote add origin git@github.com:Renderedner/runpod-test1.git
 git push --set-upstream origin master
