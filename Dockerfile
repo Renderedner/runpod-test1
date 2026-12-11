@@ -12,6 +12,7 @@ RUN pip install --break-system-packages --no-cache-dir sentencepiece
 RUN pip install --break-system-packages --no-cache-dir torch
 RUN pip install --break-system-packages --no-cache-dir accelerate
 RUN pip install --break-system-packages --no-cache-dir causal_conv1d
+RUN pip install --break-system-packages --no-cache-dir flash-linear-attention
 
 COPY 1.py .
 
