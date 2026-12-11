@@ -1,5 +1,6 @@
 # «input_test»  (to ".input_test")
 # «api_test»  (to ".api_test")
+# «git-upload»  (to ".git-upload")
 
 """
  (eepitch-vterm)                                                                                                      
@@ -13,7 +14,8 @@ ipython --no-autoindent
 """
 
 import os; import runpod; from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
-MODEL_ID = os.environ.get("MODEL_NAME", "microsoft/Phi-3-mini-4k-instruct")
+# MODEL_ID      = os.environ.get("MODEL_NAME", "microsoft/Phi-3-mini-4k-instruct")
+MODEL_ID      = os.environ.get("MODEL_NAME", "Qwen/Qwen3.5-35B-A3B")
 HF_CACHE_ROOT = "/runpod-volume/huggingface-cache/hub"
 
 # (find-dailydiag "29-10-2026.org" "112"  ".hfcdoc-local-cache" "HF_HUB_CACHE")
@@ -149,18 +151,26 @@ export LOCCACHE=~/.cache/huggingface/hub/
 docker run -it -v  $LOCCACHE:$RPDCACHE  rpdtest1
 docker image ls
 
+# funcionou e ainda ví outros modelos e esbarrei com STRATA
+https://github.com/niko1221/strata
+https://arxiv.org/abs/2601.07372
+https://github.com/IST-DASLab/GSQ
+sparsity alocation
 
 
 (find-sh  "docker volume create --help")
 (find-man "docker-volume-create")
 
+
+# «.git-upload»	(to "git-upload")
+# https://console.runpod.io/serverless/user/endpoint/yz2fqeodcqwe6w?tab=builds
 # https://github.com/new
  (eepitch-vterm)
 cd       ~/rptest/
 git init
 git add *
 git status
-git commit -m "all-of-it2"
+git commit -m "all-of-it-final"
 git status
 git remote add origin git@github.com:Renderedner/runpod-test1.git
 git push --set-upstream origin master
