@@ -59,10 +59,10 @@ import subprocess
       # subprocess.check_output(["ls", "-la", "/runpod-volume/huggingface-cache/hub/"])
       # str(subprocess.check_output(["ls", "-la", "/runpod-volume/huggingface-cache/hub/"]))
       # str(subprocess.check_output(["ls", "-la", "/runpod-volume/huggingface-cache/hub/"])).replace("\\n", "\n")
-print(str(subprocess.check_output(["ls", "-la", "/runpod-volume/huggingface-cache/hub/"])).replace("\\n", "\n"))
-print(str(subprocess.check_output(["ls", "-la", "/runpod-volume/huggingface-cache/hub/models--microsoft--Phi-3-mini-4k-instruct"])).replace("\\n", "\n"))
-print(str(subprocess.check_output(["ls", "-la", "/runpod-volume/huggingface-cache/hub/models--microsoft--Phi-3-mini-4k-instruct/snapshots"])).replace("\\n", "\n"))
-print(str(subprocess.check_output(["ls", "-la", "/runpod-volume/huggingface-cache/hub/models--microsoft--Phi-3-mini-4k-instruct/snapshots/f39ac1d28e925b323eae81227eaba4464caced4e"])).replace("\\n", "\n"))
+# print(str(subprocess.check_output(["ls", "-la", "/runpod-volume/huggingface-cache/hub/"])).replace("\\n", "\n"))
+# print(str(subprocess.check_output(["ls", "-la", "/runpod-volume/huggingface-cache/hub/models--microsoft--Phi-3-mini-4k-instruct"])).replace("\\n", "\n"))
+# print(str(subprocess.check_output(["ls", "-la", "/runpod-volume/huggingface-cache/hub/models--microsoft--Phi-3-mini-4k-instruct/snapshots"])).replace("\\n", "\n"))
+# print(str(subprocess.check_output(["ls", "-la", "/runpod-volume/huggingface-cache/hub/models--microsoft--Phi-3-mini-4k-instruct/snapshots/f39ac1d28e925b323eae81227eaba4464caced4e"])).replace("\\n", "\n"))
 
 # tokenizer = AutoTokenizer.from_pretrained(MODEL_ID, trust_remote_code=False, local_files_only=True, )
 # model     = AutoModelForCausalLM.from_pretrained( MODEL_ID, trust_remote_code=False, torch_dtype="auto",
@@ -170,7 +170,7 @@ cd       ~/rptest/
 git init
 git add *
 git status
-git commit -m "all-of-it-final"
+git commit -m "qwen-medium"
 git status
 git remote add origin git@github.com:Renderedner/runpod-test1.git
 git push --set-upstream origin master
